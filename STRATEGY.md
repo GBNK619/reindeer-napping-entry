@@ -53,3 +53,4 @@ snow drifts and hoofprints → sleigh and robin → slack reins → reindeer
 (far legs, body, near legs, head, antlers, hat, harness) → dream cloud and
 carrot → mouse → string lights → falling snow over everything, kept sparse
 enough not to soften the outlines.
+# validation: rendered twice byte-identical, 1024x1024, 147577 bytes
